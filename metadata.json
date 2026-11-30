@@ -1,0 +1,6 @@
+{
+  "name": "Pisoteca Tarragona - Magatzems Logístics, Parcel·les i Sòl Industrial",
+  "description": "Plataforma d'expansió empresarial a Tarragona: venda de magatzems logístics, parcel·les industrials finalistes, naus i serveis de comerç exterior al Port de Tarragona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
